@@ -2,7 +2,7 @@
 	"name": "ever-pulumi",
 	"version": "0.1.0",
 	"description": "Ever Pulumi",
-	"license": "GPL-3.0",
+	"license": "Apache-2.0",
 	"homepage": "https://ever.co",
 	"repository": {
 		"type": "git",
